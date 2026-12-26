@@ -7,7 +7,7 @@ h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.06;letter-spacing:-.
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.35em;min-height:54px;padding:0 28px;border-radius:0;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%);background:var(--r);color:#fff;font:700 16px/1 "Montserrat",sans-serif;white-space:nowrap;transition:background .2s,color .2s,scale .15s}
 .btn:hover{background:#fff;color:var(--k)}.btn:active{scale:.96}.btn--sm{min-height:44px;padding:0 24px;font-size:15px}.btn--k{background:var(--k)}.btn--k:hover{background:var(--r);color:#fff}.btn--w{background:#fff;color:var(--k)}.btn--w:hover{background:var(--k);color:#fff}
 .btn--l{clip-path:none;background:none;padding-inline:6px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}.btn--l:hover{background:none;color:inherit;text-decoration-thickness:4px}
-.ctas{display:flex;flex-wrap:wrap;gap:10px 20px}:focus-visible{outline:3px solid #fff;outline-offset:3px}.hora :focus-visible{outline-color:var(--r)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px 20px}:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .luz{width:10px;height:10px;border-radius:50%;background:#fff;opacity:.55;flex:none}.on .luz{opacity:1;animation:pisca 1.8s infinite}@keyframes pisca{0%{box-shadow:0 0 0 0 rgb(255 255 255/.6)}70%,100%{box-shadow:0 0 0 10px rgb(255 255 255/0)}}
 /* menu */
 .nav{position:fixed;inset:0 0 auto;z-index:20;background:var(--k);transition:box-shadow .3s}.nav.s{box-shadow:0 1px 0 #2b2d2d}.nav__in{display:flex;align-items:center;gap:28px;height:70px}.nav__logo{opacity:0;pointer-events:none;transition:opacity .4s}.nav.s .nav__logo{opacity:1;pointer-events:auto}.nav__logo svg{height:48px;width:auto;fill:#fff}
@@ -25,11 +25,6 @@ h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.06;letter-spacing:-.
 @keyframes acende{0%{opacity:0}20%{opacity:.9}32%{opacity:.1}52%{opacity:.75}64%{opacity:.25}80%,100%{opacity:1}}
 /* informações */
 .fatos{background:var(--r)}.fatos ul{display:grid;grid-template-columns:repeat(3,1fr)}.fatos li+li{border-left:1px solid rgb(255 255 255/.35)}.fatos a{display:block;height:100%;padding:20px;text-align:center;transition:background .2s}.fatos a:hover{background:#b91a23}.fatos b{display:flex;align-items:center;justify-content:center;gap:.4em;font:400 clamp(21px,1.8vw,26px)/1.25 var(--d)}.fatos a>span{display:block;margin-top:2px;font-size:16px}
-/* relógio */
-.hora{background:var(--c);color:var(--k);padding-block:clamp(64px,7vw,104px)}.hora__g{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}.hora__t p{margin:20px 0 28px;max-width:38ch;font-size:18px}.hora small{display:block;margin-top:18px;font-size:15px;color:#55595a}
-.rel{width:min(100%,560px);height:auto;margin-inline:auto;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none}.rel:focus{outline:none}.rel:focus-visible{outline:3px solid var(--r);outline-offset:6px}
-.mk{stroke:#c3c2bd;stroke-width:15;transition:stroke .25s calc(var(--k2,0)*12ms)}.mk.f{stroke:var(--k)}.mk.at{stroke:var(--r);stroke-width:21}.rel:hover .mk:not(.f):not(.at){stroke:#aeada8}.pe{fill:none;stroke:var(--k);stroke-width:21;stroke-linejoin:miter}
-.rel text{text-anchor:middle;fill:var(--k)}.rt{font:600 19px "Montserrat",sans-serif;fill:#55595a}.rh{font:400 112px/1 var(--d)}.rp{font:600 21px "Montserrat",sans-serif}
 /* fotos nos hexágonos do teto */
 .est{padding-block:clamp(70px,8vw,120px)}.est h2{text-align:center;margin-bottom:clamp(30px,4vw,56px)}
 .colmeia{display:flex;flex-wrap:wrap;justify-content:center;gap:34px 16px}.colmeia figure{width:min(402px,calc((100% - 32px)/3))}.hex{position:relative;aspect-ratio:1.62}.hex img{width:100%;height:100%;object-fit:cover;clip-path:polygon(2.6% 50%,19.3% 3%,80.7% 3%,97.4% 50%,80.7% 97%,19.3% 97%);transition:filter .35s}.hex svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:3;transition:stroke .3s}.colmeia figure:hover svg{stroke:#ff3d47}.colmeia figure:hover img{filter:brightness(1.18)}
@@ -49,7 +44,6 @@ figcaption{margin-top:12px;text-align:center;font-weight:600;font-size:16px;colo
 .js .topo h1,.js .topo p,.js .topo .btn{animation:sobe .6s 2.35s both var(--e)}.js .topo p{animation-delay:2.45s}.js .topo .btn{animation-delay:2.55s}@keyframes sobe{from{opacity:0;transform:translateY(18px)}}
 .w{display:inline-block}.js [data-w] .w{opacity:0}.js [data-w].v .w{opacity:1;animation:acende .55s calc(var(--i)*.13s) backwards steps(1)}
 .js .fatos li{opacity:0}.js .fatos .v li{opacity:1;animation:sobe .6s backwards var(--e)}.fatos .v li:nth-child(2){animation-delay:.1s!important}.fatos .v li:nth-child(3){animation-delay:.2s!important}
-.js .rel__c .mk{opacity:0}.js .rel__c.v .mk{opacity:1;animation:some .3s calc(var(--i)*38ms) backwards}@keyframes some{from{opacity:0}}
 .js .hex svg,.js .hex img,.js figcaption{opacity:0}.js .v .hex svg{opacity:1;animation:acende .6s calc(var(--i)*.18s) backwards steps(1)}.js .v .hex img{opacity:1;animation:luzfoto .9s calc(.3s + var(--i)*.18s) backwards ease-out}@keyframes luzfoto{0%{opacity:0;filter:brightness(.1)}40%{opacity:1;filter:brightness(1.7)}100%{filter:none}}.js .v figcaption{opacity:1;transition:opacity .6s calc(.6s + var(--i)*.18s)}
 .js .passos::after{transform:scaleX(0)}.js .passos.v::after{transform:none;transition:transform 1.5s .1s cubic-bezier(.4,0,.2,1)}.js .passos li{opacity:0}.js .passos.v li{opacity:1;animation:sobe .6s calc(var(--i)*.28s) backwards var(--e)}
 .js .loc :is(.loc__f,iframe,address,.ctas){opacity:0}.js .loc .v :is(address,.ctas){opacity:1;animation:sobe .6s .15s backwards var(--e)}.js .loc .v .loc__f{opacity:1}.js .loc .v .loc__f img{animation:luzfoto .9s .1s backwards ease-out}.js .loc .v iframe{opacity:1;transition:opacity .8s .3s}
@@ -57,8 +51,22 @@ figcaption{margin-top:12px;text-align:center;font-weight:600;font-size:16px;colo
 @media(max-width:1100px){.luzes{display:none}}
 @media(max-width:860px){html{scroll-padding-top:64px}.nav__links{display:none}.nav__in{gap:12px;height:64px}.nav__in>.btn{margin-left:auto}.nav__burger{display:grid;gap:7px;width:44px;height:44px;place-content:center;background:none;border:0}.nav__burger i{width:26px;height:3px;background:#fff;transition:transform .25s}.open .nav__burger i:first-child{transform:translateY(5px) rotate(45deg)}.open .nav__burger i:last-child{transform:translateY(-5px) rotate(-45deg)}.open .nav__mobile{display:grid;padding:6px 20px 26px;font:400 30px/1.2 var(--d)}.nav__mobile a{padding:9px 0}
 .topo{min-height:calc(100svh - 168px);padding:84px 0 34px}.topo__g{gap:30px}.topo p{font-size:17px}.fatos ul{grid-template-columns:1fr}.fatos li+li{border-left:0;border-top:1px solid rgb(255 255 255/.35)}.fatos a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0;text-align:left}.fatos b{font-size:19px;white-space:nowrap}.fatos a>span{margin:0;font-size:15px;text-align:right}
-.hora__g,.loc__g,.fim__g{grid-template-columns:1fr}.rt{font-size:22px}.rp{font-size:25px}.hora__g>.rel__c{order:-1}.hora__g{display:flex;flex-direction:column;align-items:stretch}.hora__t{display:contents}.hora__t h2{order:-3}.hora__t p{order:-2;margin:-10px 0 0}.hora__t .btn{align-self:center}.hora small{margin-top:-12px;text-align:center}
+.loc__g,.fim__g{grid-template-columns:1fr}
 .colmeia{gap:24px 0}.colmeia figure{width:84%}.colmeia figure:nth-child(odd){margin-right:16%}.colmeia figure:nth-child(even){margin-left:16%}.colmeia figure{--i:0!important}
 .passos{grid-template-columns:1fr;gap:26px}.passos::before,.passos::after{left:31px;right:auto;top:20px;bottom:60px;width:4px;height:auto}.passos::after{transform-origin:top}.js .passos::after{transform:scaleY(0)}.passos li{display:grid;grid-template-columns:66px 1fr;column-gap:18px}.no{grid-row:1/3}.passos h3{margin:4px 0 4px;font-size:25px}
 .loc__f,.loc iframe{height:240px}.fim__l{width:78%}.foot__in{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}}
+
+/* O que tem: objetiva, no vermelho da marca */
+.tem{background:var(--r);border-top:1px solid rgb(0 0 0/.3);color:#fff;padding-block:clamp(72px,9vw,130px)}
+.tem__cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 64px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.tem h2{max-width:13ch}.tem__cab p{font-size:18px;line-height:1.6;color:rgb(255 255 255/.9);max-width:40ch}
+.tem__g{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:clamp(36px,5vw,56px);border-top:2px solid rgb(255 255 255/.4)}
+.tem__i{padding:28px 28px 8px 0;border-right:1px solid rgb(255 255 255/.25)}.tem__i+.tem__i{padding-left:28px}.tem__i:last-child{border-right:0}
+.tem__n{display:block;font:700 14px "Montserrat",sans-serif;letter-spacing:.14em;color:var(--k);margin-bottom:16px}
+.tem__i h3{font-size:clamp(26px,2.4vw,34px);margin-bottom:10px}.tem__i p{color:rgb(255 255 255/.9);font-size:16px}
+.tem .btn--w:hover{background:var(--k);color:#fff}.tem :focus-visible{outline-color:var(--k)}
+.js .tem__i{transition:opacity .9s ease calc(var(--q)*.1s),transform .9s var(--e) calc(var(--q)*.1s)}.js .tem__i:not(.v){opacity:0;transform:translateY(24px)}
+@media(max-width:900px){.tem__cab{grid-template-columns:1fr}.tem__g{grid-template-columns:1fr 1fr}.tem__i:nth-child(2){border-right:0}.tem__i:nth-child(3){padding-left:0}.tem__i:nth-child(n+3){border-top:1px solid rgb(255 255 255/.25)}}
+@media(max-width:560px){.tem__g{grid-template-columns:1fr}.tem__i,.tem__i+.tem__i{padding:22px 0 18px;border-right:0}.tem__i+.tem__i{border-top:1px solid rgb(255 255 255/.25)}}
+@media(prefers-reduced-motion:reduce){.js .tem__i{opacity:1!important;transform:none!important}}
